@@ -124,6 +124,7 @@ Tools used across my projects and coursework:
 <br>
 
 ## Let's Connect
+💼 [LinkedIn](https://www.linkedin.com/in/mohamad-ikhsan-haidar/) | ✉️ [mhmmdikhsan09@gmail.com](mailto:mhmmdikhsan09@gmail.com) | 🌐 [Website](https://ikhsanhaidar.mhmmdikhsan09.workers.dev/)
 
 I share project walkthroughs and learning notes on [Medium](https://medium.com/@mhmmdikhsan09).
 
