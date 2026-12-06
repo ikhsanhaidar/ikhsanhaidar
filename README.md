@@ -1,140 +1,68 @@
-<p align="center">
-  <img src="./profile-banner.png" width="100%" alt="Mohamad Ikhsan Haidar — AI engineering, machine learning, and backend. Building practical AI systems.">
-</p>
+<a href="https://www.ikhsanhaidar.my.id/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-banner-dark.png">
+    <img src="./profile-banner-light.png" width="100%" alt="Ikhsan Haidar — Informatics Engineering Student · Aspiring AI Engineer. Building practical AI, from models to applications.">
+  </picture>
+</a>
 
-<p align="center">
-  Informatics Engineering Student · <strong>Universitas Bina Insani</strong><br>
-  ASAH 2026 · Next-Gen AI Engineer<br><br>
-  <strong>Open to AI / ML engineering internships</strong>
-</p>
+I'm **Ikhsan**, an Informatics Engineering student at Universitas Bina Insani connecting machine learning with software people can use. My work spans computer vision, document-grounded assistants, and AI-supported application workflows, and I try to explain the decisions, evaluation, and limitations behind each system, not only what it does.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohamad-ikhsan-haidar/"><img src="https://img.shields.io/badge/LinkedIn-Connect-216454?style=for-the-badge&amp;labelColor=102C26" alt="Connect with Ikhsan on LinkedIn"></a>
-  &nbsp;
-  <a href="https://medium.com/@mhmmdikhsan09"><img src="https://img.shields.io/badge/Medium-Read_my_notes-216454?style=for-the-badge&amp;labelColor=102C26" alt="Read Ikhsan's writing on Medium"></a>
-  &nbsp;
-  <a href="mailto:mhmmdikhsan09@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-216454?style=for-the-badge&amp;labelColor=102C26" alt="Email Ikhsan"></a>
-  &nbsp;
-  <a href="https://ikhsanhaidar.my.id/"><img src="https://img.shields.io/badge/Website-Visit_portfolio-216454?style=for-the-badge&amp;labelColor=102C26" alt="Visit Ikhsan's portfolio website"></a>
-</p>
+**Currently interning at NawaTara. Open to opportunities from February 2027.**<br>
+<sub>Internships · Part-time / freelance · Collaboration &nbsp;—&nbsp; Remote · Hybrid · On-site &nbsp;—&nbsp; Bekasi, Indonesia</sub>
 
-<p align="center">
-  <a href="#about">About</a> &nbsp; · &nbsp;
-  <a href="#selected-projects">Projects</a> &nbsp; · &nbsp;
-  <a href="#toolkit">Toolkit</a> &nbsp; · &nbsp;
-  <a href="#lets-connect">Contact</a>
-</p>
+[Portfolio](https://www.ikhsanhaidar.my.id/) · [About](https://www.ikhsanhaidar.my.id/about/) · [LinkedIn](https://www.linkedin.com/in/mohamad-ikhsan-haidar/) · [Medium](https://medium.com/@mhmmdikhsan09) · [Email](mailto:mhmmdikhsan09@gmail.com)
 
 <br>
 
-## About
+## Selected work
 
-I'm **Ikhsan**, an Informatics Engineering student working toward a career as an **AI Engineer**. I build projects that connect machine learning and local language models to usable applications, with backend engineering as a supporting foundation.
+**(01) &nbsp;[SupportOps AI](https://www.ikhsanhaidar.my.id/projects/supportops-ai/)** &nbsp;<sub>APPLIED AI · BACKEND INTEGRATION</sub><br>
+Connecting support tickets, policy retrieval, and response drafting, with people in control of sensitive decisions. A scikit-learn classifier routes tickets, TF-IDF retrieves policy documents, and Ollama drafts replies that staff review; order cancellations need administrator approval.<br>
+<sub>React · TypeScript · FastAPI · SQLAlchemy · SQLite · scikit-learn · Ollama · Docker &nbsp;—&nbsp; [Repository](https://github.com/ikhsanhaidar/supportops-ai) · Learning prototype with synthetic data</sub>
 
-Through **ASAH 2026 by Dicoding** and independent projects, I'm developing my skills in data preparation, model evaluation, and end-to-end application development. I expect to graduate in **October 2027**.
+**(02) &nbsp;[HR Policy RAG Assistant](https://www.ikhsanhaidar.my.id/projects/hr-policy-rag-assistant/)** &nbsp;<sub>RETRIEVAL-AUGMENTED GENERATION</sub><br>
+Indonesian-language answers grounded in HR policy documents, with source references and room to say "I don't know." Document ingestion, semantic retrieval, and local generation, built for local or on-premise use.<br>
+<sub>Python · FastAPI · Streamlit · PyMuPDF · EmbeddingGemma · Qdrant · Ollama · Qwen 2.5 &nbsp;—&nbsp; [Repository](https://github.com/ikhsanhaidar/hr-policy-rag-assistant)</sub>
 
-My goal is to explain more than what a project does: **why I chose the approach, how I tested it, and where it still falls short.**
+**(03) &nbsp;[AgriScan AI](https://www.ikhsanhaidar.my.id/projects/agriscan-ai/)** &nbsp;<sub>COMPUTER VISION · ACADEMIC PROJECT</sub><br>
+Corn leaf disease detection that combines CNN image classification with a rule-based expert system for humidity, season, temperature, and plant age, then suggests staged pest-management steps.<br>
+<sub>Python · TensorFlow / Keras · OpenCV · Flask &nbsp;—&nbsp; [Repository](https://github.com/ikhsanhaidar/corn-leaf-disease-detection) · Field performance not established</sub>
 
-<br>
+**(04) &nbsp;[PestGuard](https://www.ikhsanhaidar.my.id/projects/pestguard/)** &nbsp;<sub>COMPUTER VISION · ACADEMIC PROJECT</sub><br>
+Mustard-leaf pest classification on a public Kaggle dataset, comparing a CNN from scratch with VGG16, Xception, and NASNetMobile, plus a dashboard for evaluation and reporting.<br>
+<sub>Python · TensorFlow · Flask &nbsp;—&nbsp; [Repository](https://github.com/ikhsanhaidar/project-hama-sawi)</sub>
 
-## Selected Projects
+**(05) &nbsp;[Museum Catur Indonesia](https://www.ikhsanhaidar.my.id/projects/museum-catur/)** &nbsp;<sub>WEB DEVELOPMENT · UI/UX</sub><br>
+Frontend, UI/UX, initial application logic, and Midtrans Snap integration for event registration and payment, as part of a team project.<br>
+<sub>PHP · CodeIgniter 3 · MySQL · Midtrans · Bootstrap · jQuery &nbsp;—&nbsp; Private repository</sub>
 
-### 01 — SupportOps AI
-
-<sub>APPLIED AI &nbsp; / &nbsp; POLICY RETRIEVAL &nbsp; / &nbsp; HUMAN APPROVAL</sub>
-
-**AI-assisted customer support with human approval for sensitive actions.**
-
-A local application connecting customer tickets, ML classification, policy retrieval, and response drafting. Staff review AI-generated replies; administrators approve order cancellation requests.
-
-- **AI workflow:** scikit-learn classification, TF-IDF retrieval, and local generation with Ollama.
-- **Application controls:** backend role checks, transactional cancellation, audit logs, and idempotency.
-- **Verification:** the release audit records 17 passing backend tests and one passing browser end-to-end scenario.
-
-`Python` `FastAPI` `React` `TypeScript` `scikit-learn` `SQLite` `Ollama` `Docker`
-
-[Explore repository →](https://github.com/ikhsanhaidar/supportops-ai)
-
-<sub>Learning prototype with synthetic data. Not production-ready; evaluation results do not establish performance on real customer tickets.</sub>
+<sub>Each project page on the portfolio covers the approach, evaluation, and limitations in more detail.</sub>
 
 <br>
 
-### 02 — HR Policy RAG Assistant
+## Experience
 
-<sub>RETRIEVAL-AUGMENTED GENERATION &nbsp; / &nbsp; LOCAL LLMS</sub>
+**Software Engineer Intern** · PT Nawasena Nusantara Teknologi (NawaTara) &nbsp;<sub>OCTOBER 2026 – PRESENT</sub><br>
+Building Next.js web applications to client requirements: the ikamo.id alumni platform from start to finish, and features for Le easy ERP such as asset management with map integration. Also testing roles, permissions, and business flows, and building an AI-assisted QA automation tool for the team.
 
-**Indonesian-language question answering grounded in HR policy documents.**
-
-A completed local project connecting document processing, retrieval, and language-model generation to answer policy questions with source references.
-
-- **Focus:** traceable answers and handling questions that available documents cannot answer.
-- **Approach:** a locally run, document-based assistant exploring an on-premise workflow.
-
-`Python` `FastAPI` `Streamlit` `Qdrant` `multilingual-e5-base` `PyMuPDF` `Ollama`
-
-[Explore repository →](https://github.com/ikhsanhaidar/hr-policy-rag-assistant)
-
-<br>
-
-### 03 — Pest Guard
-
-<sub>COMPUTER VISION &nbsp; / &nbsp; DEEP LEARNING &nbsp; / &nbsp; WEB APPLICATION</sub>
-
-**Computer vision for pest-related conditions in mustard leaves.**
-
-An academic project that accepts leaf images and presents model predictions through a web application, built using a Kaggle dataset with AI assistance during development.
-
-- **Implementation:** TensorFlow image classification connected to a Flask application.
-- **Learning:** integrating a model into an application and explaining its predictions and limitations.
-
-`Python` `TensorFlow` `Flask` `Computer Vision`
-
-[Explore repository →](https://github.com/ikhsanhaidar/project-hama-sawi)
+**Bachelor's degree in Informatics Engineering** · Universitas Bina Insani &nbsp;<sub>2023 – EXPECTED OCTOBER 2027</sub><br>
+Plus the ASAH 2026 Next-Gen AI Engineer learning path by Dicoding, and a co-authored [journal article](https://doi.org/10.58602/chain.v4i4.343) on functional testing of the university eCampus website.
 
 <br>
 
 ## Toolkit
 
-![Python](https://img.shields.io/badge/Python-102C26?style=flat-square&logo=python&logoColor=D4F76A)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-102C26?style=flat-square&logo=tensorflow&logoColor=D4F76A)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-102C26?style=flat-square&logo=scikitlearn&logoColor=D4F76A)
-![FastAPI](https://img.shields.io/badge/FastAPI-102C26?style=flat-square&logo=fastapi&logoColor=D4F76A)
-![React](https://img.shields.io/badge/React-102C26?style=flat-square&logo=react&logoColor=D4F76A)
-![TypeScript](https://img.shields.io/badge/TypeScript-102C26?style=flat-square&logo=typescript&logoColor=D4F76A)
-![Docker](https://img.shields.io/badge/Docker-102C26?style=flat-square&logo=docker&logoColor=D4F76A)
-![Git](https://img.shields.io/badge/Git-102C26?style=flat-square&logo=git&logoColor=D4F76A)
-
-Tools used across my projects and coursework:
-
-| Area | Technologies |
+| Area | Tools |
 | --- | --- |
-| AI & machine learning | Python, scikit-learn, TensorFlow, TF-IDF, Ollama |
-| Retrieval & documents | Qdrant, multilingual-e5, PyMuPDF |
-| Applications | FastAPI, Flask, React, TypeScript, Streamlit |
-| Data & persistence | SQLAlchemy, SQLite, MySQL |
-| Development & delivery | Git, GitHub Actions, Docker, Linux, pytest, Playwright |
-| ML experimentation | MLflow, DagsHub |
+| Models & perception | Python, scikit-learn, TensorFlow / Keras, OpenCV |
+| Retrieval & language | Document ingestion, semantic retrieval, Qdrant, Ollama |
+| Software & workflows | FastAPI, Flask, React, Next.js, TypeScript, PostgreSQL, SQL, Docker |
+| Quality assurance | Black-box testing, role & permission testing, business-flow testing, bug reporting |
 
 <br>
 
-## Current Focus
+## Let's build something useful.
 
-- **Model evaluation:** understanding errors, selecting meaningful metrics, and keeping evaluation data separate from development.
-- **Applied AI:** building grounded responses and workflows that include human review.
-- **Engineering practice:** testing APIs, tracking experiments, and documenting technical trade-offs.
+Have an internship, a project, or an idea to explore? I'd love to hear from you.
 
-<br>
-
-## Let's Connect
-
-I'm looking for an internship where I can contribute to AI/ML applications, strengthen my engineering foundations, and learn from experienced teammates.
-
-I share project walkthroughs and learning notes on [Medium](https://medium.com/@mhmmdikhsan09), and more about my work is on my [portfolio website](https://ikhsanhaidar.my.id/).
-
-**[Connect on LinkedIn](https://www.linkedin.com/in/mohamad-ikhsan-haidar/)** · **[mhmmdikhsan09@gmail.com](mailto:mhmmdikhsan09@gmail.com)** · **[Website](https://ikhsanhaidar.my.id/)**
-
-<br>
-
-<p align="center">
-  <sub>Practical AI. Clear decisions. Continuous learning.</sub>
-</p>
+**[mhmmdikhsan09@gmail.com](mailto:mhmmdikhsan09@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/mohamad-ikhsan-haidar/) · [Medium](https://medium.com/@mhmmdikhsan09) · [ikhsanhaidar.my.id](https://www.ikhsanhaidar.my.id/)
