@@ -1,7 +1,7 @@
 <a href="https://www.ikhsanhaidar.my.id/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-banner-dark.png">
-    <img src="./profile-banner-light.png" width="100%" alt="Ikhsan Haidar — Informatics Engineering Student · Aspiring AI Engineer. Building practical AI, from models to applications.">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-banner-dark.svg">
+    <img src="./profile-banner-light.svg" width="100%" alt="Ikhsan Haidar — Informatics Engineering Student · Aspiring AI Engineer. Building practical AI, from models to applications.">
   </picture>
 </a>
 
