@@ -14,6 +14,8 @@
   <a href="https://medium.com/@mhmmdikhsan09"><img src="https://img.shields.io/badge/Medium-Read_my_notes-216454?style=for-the-badge&amp;labelColor=102C26" alt="Read Ikhsan's writing on Medium"></a>
   &nbsp;
   <a href="mailto:mhmmdikhsan09@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-216454?style=for-the-badge&amp;labelColor=102C26" alt="Email Ikhsan"></a>
+  &nbsp;
+  <a href="https://ikhsanhaidar.mhmmdikhsan09.workers.dev/"><img src="https://img.shields.io/badge/Website-Visit_portfolio-216454?style=for-the-badge&amp;labelColor=102C26" alt="Visit Ikhsan's portfolio website"></a>
 </p>
 
 <p align="center">
@@ -124,13 +126,12 @@ Tools used across my projects and coursework:
 <br>
 
 ## Let's Connect
-💼 [LinkedIn](https://www.linkedin.com/in/mohamad-ikhsan-haidar/) | ✉️ [mhmmdikhsan09@gmail.com](mailto:mhmmdikhsan09@gmail.com) | 🌐 [Website](https://ikhsanhaidar.mhmmdikhsan09.workers.dev/)
-
-I share project walkthroughs and learning notes on [Medium](https://medium.com/@mhmmdikhsan09).
 
 I'm looking for an internship where I can contribute to AI/ML applications, strengthen my engineering foundations, and learn from experienced teammates.
 
-**[Connect on LinkedIn](https://www.linkedin.com/in/mohamad-ikhsan-haidar/)** · **[mhmmdikhsan09@gmail.com](mailto:mhmmdikhsan09@gmail.com)**
+I share project walkthroughs and learning notes on [Medium](https://medium.com/@mhmmdikhsan09), and more about my work is on my [portfolio website](https://ikhsanhaidar.mhmmdikhsan09.workers.dev/).
+
+**[Connect on LinkedIn](https://www.linkedin.com/in/mohamad-ikhsan-haidar/)** · **[mhmmdikhsan09@gmail.com](mailto:mhmmdikhsan09@gmail.com)** · **[Website](https://ikhsanhaidar.mhmmdikhsan09.workers.dev/)**
 
 <br>
 
